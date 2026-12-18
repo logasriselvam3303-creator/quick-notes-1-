@@ -1,0 +1,15 @@
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#22243a;background:#f5f6fb;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#e8eaff 0,transparent 55%),#f5f6fb}
+.shell{width:min(720px,calc(100% - 32px));margin:0 auto;padding:54px 0 30px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:30px}.brand-mark{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:#6259d9;color:white;font-size:25px;box-shadow:0 8px 20px #6259d933}
+.eyebrow{margin:0 0 5px;color:#8889a2;font-size:10px;font-weight:800;letter-spacing:1.6px}h1{font-size:30px;letter-spacing:-1px;margin:0}h2{font-size:22px;letter-spacing:-.5px;margin:0}
+.card{background:#fff;border:1px solid #e9e9f1;border-radius:18px;box-shadow:0 8px 28px #30305c08}
+.composer{padding:24px}label{display:block;font-size:14px;font-weight:700;margin-bottom:10px}
+textarea{width:100%;resize:vertical;min-height:116px;border:1px solid #e6e6ef;border-radius:12px;padding:14px;font:inherit;font-size:14px;line-height:1.6;color:#282940;outline:none;background:#fcfcfe}
+textarea:focus{border-color:#8179e8;box-shadow:0 0 0 3px #8179e81c}.composer-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+.hint,.muted{color:#9999ac;font-size:12px}button{border:0;border-radius:11px;padding:11px 16px;background:#6259d9;color:#fff;font:700 13px inherit;cursor:pointer;display:flex;gap:18px;align-items:center;box-shadow:0 5px 14px #6259d933}
+button:hover{background:#5148c7}button:disabled{opacity:.55;cursor:wait}#message{font-size:13px;margin:10px 0 0;min-height:0}#message:empty{display:none}.error{color:#c13c53}.success{color:#27845b}
+.notes-section{margin-top:38px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:15px}.count{font-size:12px;color:#777891;background:#ececf6;border-radius:20px;padding:6px 10px}
+.empty{padding:25px;text-align:center;color:#89899f;font-size:14px}ul{list-style:none;padding:0;margin:0}.note{padding:17px 19px;margin:10px 0}.note-text{margin:0 0 11px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:14px}.note small{color:#9999ac;font-size:11px}
+footer{text-align:center;color:#aaaabd;font-size:11px;margin-top:40px}
+@media(max-width:520px){.shell{padding-top:32px}.composer{padding:18px}.composer-bottom{align-items:flex-start;flex-direction:column}button{width:100%;justify-content:space-between}}

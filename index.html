@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fb">
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div><p class="eyebrow">YOUR PERSONAL SPACE</p><h1>Quick Notes</h1></div>
+    </header>
+    <section class="composer card">
+      <label for="note-text">What’s on your mind?</label>
+      <textarea id="note-text" rows="4" maxlength="1000" placeholder="Capture a thought, reminder, or idea..."></textarea>
+      <div class="composer-bottom">
+        <span class="hint">Up to 1,000 characters</span>
+        <button id="save" type="button"><span>Save note</span><span aria-hidden="true">↗</span></button>
+      </div>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+    <section class="notes-section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR COLLECTION</p><h2>Saved notes</h2></div><span class="count" id="count">0 notes</span></div>
+      <p id="empty" class="empty card">No notes yet. Your next great idea can start here.</p>
+      <ul id="notes" aria-live="polite"></ul>
+    </section>
+    <footer>Simple thoughts. Safely saved.</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
